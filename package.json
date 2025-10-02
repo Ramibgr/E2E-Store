@@ -1,0 +1,26 @@
+{
+  "name": "test",
+  "version": "1.0.0",
+  "description": "tester avec cypress",
+  "keywords": [
+    "cypress"
+  ],
+  "homepage": "https://github.com/Ramibgr/E2E-Store#readme",
+  "bugs": {
+    "url": "https://github.com/Ramibgr/E2E-Store/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ramibgr/E2E-Store.git"
+  },
+  "license": "ISC",
+  "author": "rami",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress"
+  },
+  "dependencies": {
+    "cypress": "^15.3.0"
+  }
+}
